@@ -1,5 +1,8 @@
-## Hi there 👋
+## Carlos R.
 
+Welcome to my Digital Public Policy Lab. Here you will find Jupyter Notebooks where I translate economic theory into Python code, and legal arguments into data visualizations. I speak Math, Law, and Code.
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-black?style=flat-square&logo=linkedin)](https://linkedin.com/in/carlos-vega-633639237)
 <!--
 **carlos-quant/carlos-quant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
