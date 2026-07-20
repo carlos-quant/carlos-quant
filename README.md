@@ -1,4 +1,4 @@
-## Carlos R.
+## Carlos Vega
 
 Welcome to my Digital Public Policy Lab. Here you will find Jupyter Notebooks where I translate economic theory into Python code, and legal arguments into data visualizations. I speak Math, Law, and Code.
 
